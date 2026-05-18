@@ -558,7 +558,7 @@ const Pentakuhl = () => {
                     href={lastOffice.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-[#666] font-light leading-relaxed mb-2.5 max-w-[260px] hover:text-[#f06c30] transition-colors block"
+                    className="text-sm text-[#666] font-normal leading-relaxed mb-2.5 max-w-[260px] hover:text-[#f06c30] transition-colors block"
                   >
                     {lastOffice.address}
                   </a>

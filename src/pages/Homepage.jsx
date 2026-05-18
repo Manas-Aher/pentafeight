@@ -284,7 +284,7 @@ const HomeAboutSection = () => (
         <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-8 px-5 pt-10 sm:px-7 md:grid-cols-[190px_1fr] md:gap-14 md:pt-12">
           <SectionLabel eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.title} />
 
-          <p className="max-w-[760px] text-center text-[18px] font-light leading-[1.65] text-[#53677a] sm:text-[22px] md:text-left md:text-[23px] lg:text-[25px]">
+          <p className="max-w-[760px] text-center text-[18px] font-bold leading-[1.65] text-black sm:text-[22px] md:text-left md:text-[23px] md:text-[#53677a] lg:text-[25px]">
             {ABOUT_CONTENT.description}
           </p>
         </div>
@@ -865,7 +865,7 @@ const HomepageOfficesSection = () => (
               href={office.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="mb-2.5 block max-w-[260px] text-sm font-light leading-relaxed text-[#666] transition-colors hover:text-[#f06c30]"
+              className="mb-2.5 block max-w-[260px] text-sm font-normal leading-relaxed text-[#666666] transition-colors hover:text-[#f06c30]"
             >
               {office.address}
             </a>
