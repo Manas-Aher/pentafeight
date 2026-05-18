@@ -99,7 +99,7 @@ const ProductSolutionPanel = ({ solution, panelRef, contentClassName = '', style
     }`}
   >
     <div
-      className={`absolute inset-0 z-10 flex flex-col items-center overflow-y-auto py-8 md:py-10 ${contentClassName}`}
+      className={`absolute inset-0 z-10 flex flex-col items-center overflow-hidden py-8 md:py-10 ${contentClassName}`}
     >
       <h2 className="mb-4 text-center text-[22px] font-normal leading-tight text-black md:mb-6 md:text-[35px] lg:text-[50px]">
         {solution.title}
@@ -200,8 +200,8 @@ const ProductSolutionsSection = () => {
 
   return (
     <>
-      <section ref={sectionRef} className="hidden overflow-visible bg-white pb-20 md:block">
-        <div className="relative mx-auto my-8 flex h-[620px] items-center justify-between gap-0 overflow-visible bg-white px-3 py-3">
+      <section ref={sectionRef} className="hidden overflow-hidden bg-white pb-20 md:block">
+        <div className="relative mx-auto my-8 flex h-[620px] items-center justify-between gap-0 overflow-hidden bg-white px-3 py-3">
           <ProductSolutionPanel
             solution={productSolutions[0]}
             panelRef={leftPanelRef}
@@ -226,7 +226,7 @@ const ProductSolutionsSection = () => {
       </section>
 
       <section className="block bg-white md:hidden">
-        <div className="flex flex-col gap-8 overflow-visible px-6 py-8">
+        <div className="flex flex-col gap-8 overflow-hidden px-6 py-8">
           <div className="flex items-center justify-center text-[32px] text-black mb-4">
             Product Solutions
           </div>
@@ -324,7 +324,7 @@ const FreightFeaturesSection = () => {
 
 const Pentakuhl = () => {
   return (
-    <div className="relative min-h-screen w-full overflow-x-hidden bg-black font-sans">
+    <div className="relative min-h-screen w-full overflow-x-hidden overflow-y-hidden bg-black font-sans">
       <Navbar />
 
       <img
@@ -558,12 +558,12 @@ const Pentakuhl = () => {
                     href={lastOffice.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-[#666] font-normal leading-relaxed mb-2.5 max-w-[260px] hover:text-[#f06c30] transition-colors block"
+                    className="text-sm text-[#666666] font-normal leading-relaxed mb-2.5 max-w-[260px] hover:text-[#f06c30] transition-colors block"
                   >
                     {lastOffice.address}
                   </a>
 
-                  <p className="text-sm text-[#666] font-light">
+                  <p className="text-sm text-[#666] font-normal">
                     {lastOffice.phone}
                   </p>
                 </motion.div>
