@@ -48,7 +48,7 @@ const SeriesGuide = () => {
         </div>
 
         <div className="mx-auto mb-[28px] max-w-[1430px]">
-          <div className="overflow-hidden border border-[#eeeeee] bg-white shadow-[0_2px_5px_rgba(0,0,0,0.12)]">
+          <div className="bg-shadow overflow-hidden border border-[#eeeeee] bg-white">
             <div
               className="grid grid-cols-2 md:grid-cols-4"
               onMouseLeave={() => setActiveSeries(seriesData[0])}
@@ -72,7 +72,7 @@ const SeriesGuide = () => {
           </div>
         </div>
 
-        <div className="mx-auto min-h-[187px] max-w-[1430px] rounded-[4px] border border-[#eeeeee] bg-white px-6 py-8 shadow-[0_2px_5px_rgba(0,0,0,0.12)] md:px-10 md:py-11">
+        <div className="bg-shadow mx-auto min-h-[187px] max-w-[1430px] rounded-[4px] border border-[#eeeeee] bg-white px-6 py-8 md:px-10 md:py-11">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeSeries.id}

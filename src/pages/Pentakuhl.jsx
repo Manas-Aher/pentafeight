@@ -94,12 +94,12 @@ const ProductSolutionPanel = ({ solution, panelRef, contentClassName = '', style
   <div
     ref={panelRef}
     style={style}
-    className={`relative z-10 overflow-hidden bg-white shadow-[0_2px_8px_rgba(99,99,99,0.2)] ${
+    className={`product-solution-panel relative z-10 bg-white ${
       compact ? 'min-h-[520px] w-full' : ''
     }`}
   >
     <div
-      className={`absolute inset-0 flex flex-col items-center overflow-y-auto py-8 md:py-10 ${contentClassName}`}
+      className={`absolute inset-0 z-10 flex flex-col items-center overflow-y-auto py-8 md:py-10 ${contentClassName}`}
     >
       <h2 className="mb-4 text-center text-[22px] font-normal leading-tight text-black md:mb-6 md:text-[35px] lg:text-[50px]">
         {solution.title}
@@ -110,7 +110,7 @@ const ProductSolutionPanel = ({ solution, panelRef, contentClassName = '', style
 
       <div className="mt-6 flex w-full flex-col gap-6 px-4 md:mt-10 md:gap-10 md:px-6 lg:px-12">
         {solution.rows.map((row) => (
-          <div key={row.label} className="grid min-h-[92px] grid-cols-1 p-3 shadow md:grid-cols-3">
+          <div key={row.label} className="grid min-h-[92px] grid-cols-1 p-3 bg-shadow md:grid-cols-3">
             <div className="mb-4 flex items-center justify-center md:mb-0 md:justify-start">
               <h3 className="text-[16px] font-medium text-black md:pl-2 md:text-[22px] lg:text-[30px]">
                 {row.label}
@@ -200,8 +200,8 @@ const ProductSolutionsSection = () => {
 
   return (
     <>
-      <section ref={sectionRef} className="hidden md:block bg-white pb-20 overflow-hidden">
-        <div className="relative flex items-center justify-between gap-0 mx-auto my-8 overflow-hidden h-[596px] bg-white">
+      <section ref={sectionRef} className="hidden overflow-visible bg-white pb-20 md:block">
+        <div className="relative mx-auto my-8 flex h-[620px] items-center justify-between gap-0 overflow-visible bg-white px-3 py-3">
           <ProductSolutionPanel
             solution={productSolutions[0]}
             panelRef={leftPanelRef}
@@ -225,8 +225,8 @@ const ProductSolutionsSection = () => {
         </div>
       </section>
 
-      <section className="block md:hidden bg-white">
-        <div className="overflow-hidden px-6 py-8">
+      <section className="block bg-white md:hidden">
+        <div className="flex flex-col gap-8 overflow-visible px-6 py-8">
           <div className="flex items-center justify-center text-[32px] text-black mb-4">
             Product Solutions
           </div>
