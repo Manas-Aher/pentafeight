@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Fredoka:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* 3D Flip Card Button Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+  -webkit-perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-x-180 {
+  transform: rotateX(180deg);
+  -webkit-transform: rotateX(180deg);
+}
+/* Trigger rotation of inner container on group hover */
+.group:hover .group-hover-rotate-x-180 {
+  transform: rotateX(180deg);
+  -webkit-transform: rotateX(180deg);
+}
+
+.font-cursive {
+  font-family: 'Fredoka', 'Comfortaa', 'Comic Neue', 'Comic Sans MS', sans-serif;
+}
