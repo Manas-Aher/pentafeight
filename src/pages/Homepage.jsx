@@ -276,15 +276,15 @@ const HomeAboutSection = () => (
       <img
         src="/images/whiteBg.png"
         alt=""
-        className="pointer-events-none absolute inset-0 z-10 h-full w-full object-cover object-top"
+        className="pointer-events-none absolute left-0 top-0 z-10 h-[200%] w-full object-fill md:inset-0 md:h-full md:object-cover md:object-top"
         aria-hidden="true"
       />
 
       <section id="home-about" className="relative z-20 overflow-hidden bg-transparent">
-        <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-8 px-5 pt-10 sm:px-7 md:grid-cols-[190px_1fr] md:gap-14 md:pt-12">
+        <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-0 px-5 pt-10 sm:px-7 md:grid-cols-[190px_1fr] md:gap-14 md:pt-12">
           <SectionLabel eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.title} />
 
-          <p className="max-w-[760px] text-center text-[18px] font-bold leading-[1.65] text-black sm:text-[22px] md:text-left md:text-[23px] md:text-[#53677a] lg:text-[25px]">
+          <p className="max-w-[760px] text-center text-[18px] font-light leading-[1.65] text-[#53677a] sm:text-[22px] md:text-left md:text-[23px] lg:text-[25px]">
             {ABOUT_CONTENT.description}
           </p>
         </div>
